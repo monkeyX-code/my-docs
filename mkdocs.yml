@@ -5,6 +5,7 @@ site_author: 谢成良
 theme:
   name: material
   language: zh
+  font: false
   features:
     - navigation.top
     - navigation.tracking
