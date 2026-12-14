@@ -6,8 +6,8 @@ theme:
   name: material
   language: zh
   features:
-    - navigation.tabs
     - navigation.top
+    - navigation.tracking
     - search.suggest
     - content.code.copy
   palette:
